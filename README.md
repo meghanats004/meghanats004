@@ -1,5 +1,28 @@
 # 💫 About Me:
-I'm a Student
+Hi 👋, I'm Megha  
+
+🎓 MCA Student  
+🎥 Educational Content Creator – Learn Tech Visually  
+
+💻 I create short, visual content to explain:
+- Computer Basics  
+- Operating Systems  
+- Networking Concepts  
+
+📊 Also exploring:
+- Data Science  
+- Python Programming  
+
+🛠️ Skills:
+Python  • OS • Networks  
+
+🎯 Goal:
+To build a career in Data Science and grow as a tech educator.  
+
+📫 Reach me:
+meghanats350@gmail.com  
+
+✨ Making tech simple, one concept at a time.
 
 
 ## 🌐 Socials:
